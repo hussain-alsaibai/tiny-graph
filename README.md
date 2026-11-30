@@ -14,7 +14,7 @@
 |---------|-----------|----------|--------|-------|
 | **Dependencies** | None (stdlib only) | NumPy, etc. | C extension required | Java server required |
 | **Install size** | ~0 KB | ~MB | ~MB | GB |
-| **Setup** | `pip install tiny_graph` | `pip install networkx` | compile + install | install + start server |
+| **Setup** | `pip install git+https://github.com/hussain-alsaibai/tiny-graph.git` | `pip install networkx` | compile + install | install + start server |
 | **Data store** | In-memory | In-memory | In-memory | External database |
 | **Pattern matching** | CYPHER-lite | No | Yes | Full CYPHER |
 | **Persistence** | JSON export/load | Pickle only | Pickle only | Built-in |
@@ -41,7 +41,8 @@
 ### Installation
 
 ```bash
-pip install tiny-graph
+# From GitHub (recommended -- not yet on PyPI)
+pip install https://github.com/hussain-alsaibai/tiny-graph.git
 ```
 
 Or just copy `tiny_graph.py` into your project — no install needed.
