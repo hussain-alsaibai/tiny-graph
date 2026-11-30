@@ -42,7 +42,7 @@
 
 ```bash
 # From GitHub (recommended -- not yet on PyPI)
-pip install https://github.com/hussain-alsaibai/tiny-graph.git
+pip install git+https://github.com/hussain-alsaibai/tiny-graph.git
 ```
 
 Or just copy `tiny_graph.py` into your project — no install needed.
